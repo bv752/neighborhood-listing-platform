@@ -1,0 +1,7 @@
+{
+  "name": "Real Estate TypeScript Schema",
+  "description": "Strict TypeScript interfaces and schema specification for real estate Property and Sponsor entities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
