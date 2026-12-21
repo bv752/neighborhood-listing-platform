@@ -1,0 +1,18 @@
++---------------+       1:N       +-------------------+
+|   profiles    |---------------->|    properties     |
+|---------------|                 |-------------------|
+| id (PK, FK)   |                 | id (PK)           |
+| email         |                 | owner_id (FK)     |
+| role          |                 | title, address... |
++---------------+                 | price, status     |
+        |                         +-------------------+
+        | 1:N                        | 1:N        | 1:N
+        v                            v            v
++---------------+       +-------------------+   +-------------------+
+|   inquiries   |<------| property_sponsors |   |     sponsors      |
+|---------------|       |-------------------|   |-------------------|
+| id (PK)       |       | property_id (PK)  |<--| id (PK)           |
+| property_id   |       | sponsor_id (PK)   |   | business_name     |
+| sender_id     |       | placement_tier    |   | is_active         |
+| message       |       +-------------------+   +-------------------+
++---------------+
