@@ -1,0 +1,103 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "source_note": "Synthetic test dataset generated for neighborhood-listing-platform. All property addresses, pricing, and local sponsors are fictional."
+  },
+  "properties": [
+    {
+      "property_id": "prop-la-001",
+      "title": "Sunlit Silver Lake Bungalow",
+      "street_address": "1420 Sunset Blvd",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip_code": "90026",
+      "property_type": "house",
+      "price": 3850,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "square_feet": 1250,
+      "amenities": [
+        "in_unit_laundry",
+        "parking",
+        "pet_friendly",
+        "air_conditioning"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800",
+      "image_alt": "Front exterior of a renovated single-story bungalow with drought-tolerant landscaping and driveway",
+      "local_sponsors": [
+        {
+          "sponsor_id": "spon-ep-001",
+          "business_name": "Echo Park Hardware",
+          "tagline": "Neighborhood tools, paint, and home repair supplies since 1998",
+          "cta_text": "Get 15% Off First Visit",
+          "cta_url": "https://example.com/sponsors/echo-park-hardware",
+          "placement_tier": "featured"
+        }
+      ]
+    },
+    {
+      "property_id": "prop-la-002",
+      "title": "Modern Arts District Loft",
+      "street_address": "740 Mateo St",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip_code": "90021",
+      "property_type": "apartment",
+      "price": 2950,
+      "bedrooms": 1,
+      "bathrooms": 1.5,
+      "square_feet": 1080,
+      "amenities": [
+        "in_unit_laundry",
+        "air_conditioning",
+        "dishwasher",
+        "gym_access",
+        "ev_charging"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800",
+      "image_alt": "Open-concept industrial loft living space with polished concrete floors and tall factory windows",
+      "local_sponsors": [
+        {
+          "sponsor_id": "spon-ad-002",
+          "business_name": "Little Tokyo Roasters",
+          "tagline": "Small-batch specialty coffee and pastries three blocks away",
+          "cta_text": "Claim Free Drip Coffee",
+          "cta_url": "https://example.com/sponsors/little-tokyo-roasters",
+          "placement_tier": "standard"
+        }
+      ]
+    },
+    {
+      "property_id": "prop-la-003",
+      "title": "Culver City Garden Townhouse",
+      "street_address": "4115 Overland Ave",
+      "city": "Culver City",
+      "state": "CA",
+      "zip_code": "90232",
+      "property_type": "townhouse",
+      "price": 4200,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "square_feet": 1640,
+      "amenities": [
+        "in_unit_laundry",
+        "parking",
+        "pet_friendly",
+        "balcony",
+        "dishwasher"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800",
+      "image_alt": "Two-story contemporary townhouse featuring a private second-floor balcony and courtyard entrance",
+      "local_sponsors": [
+        {
+          "sponsor_id": "spon-cc-003",
+          "business_name": "Westside Green Cleaners",
+          "tagline": "Non-toxic garment care with free neighborhood pickup and delivery",
+          "cta_text": "View Weekly Specials",
+          "cta_url": "https://example.com/sponsors/figueroa-market",
+          "placement_tier": "standard"
+        }
+      ]
+    }
+  ]
+}
